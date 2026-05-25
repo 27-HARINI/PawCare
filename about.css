@@ -1,0 +1,336 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#f8fafc;
+    overflow-x:hidden;
+}
+
+/* NAVBAR */
+
+.custom-nav{
+    background:rgba(0,0,0,0.5);
+    backdrop-filter:blur(10px);
+    padding:15px 0;
+}
+
+.navbar-brand{
+    font-size:30px;
+}
+
+.nav-link{
+    color:white !important;
+    margin-left:15px;
+    transition:0.3s;
+}
+
+.nav-link:hover{
+    color:#ffc107 !important;
+}
+
+/* HERO */
+
+.hero{
+    position:relative;
+    height:85vh;
+    background:url('https://images.pexels.com/photos/36491683/pexels-photo-36491683.jpeg');
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+.overlay{
+    position:absolute;
+    inset:0;
+    background:rgba(0,0,0,0.6);
+}
+
+.hero-content{
+    position:relative;
+    z-index:2;
+}
+
+.hero-content h1{
+    font-size:70px;
+    font-weight:700;
+}
+
+.hero-content p{
+    font-size:22px;
+    margin-top:20px;
+}
+
+/* ABOUT */
+
+.about-img{
+    border-radius:30px;
+}
+
+.about-content .tag{
+    background:#f59e0b;
+    color:white;
+    padding:8px 20px;
+    border-radius:30px;
+    font-weight:600;
+}
+
+.about-content h2{
+    font-size:48px;
+    margin:25px 0;
+    font-weight:700;
+}
+
+.about-content p{
+    color:#555;
+    line-height:1.9;
+}
+
+/* SECTION TITLE */
+
+.section-title h2{
+    font-size:45px;
+    font-weight:700;
+}
+
+/* MISSION */
+
+.mission-section{
+    padding:80px 0;
+}
+
+.mission-card{
+    background:white;
+    padding:50px;
+    border-radius:25px;
+    text-align:center;
+    box-shadow:0 10px 30px rgba(0,0,0,0.08);
+    transition:0.4s;
+}
+
+.mission-card:hover{
+    transform:translateY(-10px);
+}
+
+.mission-card i{
+    font-size:50px;
+    color:#f59e0b;
+}
+
+.mission-card h3{
+    margin:20px 0;
+    font-weight:700;
+}
+
+/* STATS */
+
+.stats-section{
+    padding:80px 0;
+    background:#f59e0b;
+}
+
+.stat-box{
+    color:white;
+}
+
+.stat-box h2{
+    font-size:55px;
+    font-weight:700;
+}
+
+/* CHOOSE */
+
+.choose-card{
+    background:white;
+    padding:40px;
+    border-radius:25px;
+    text-align:center;
+    box-shadow:0 10px 30px rgba(0,0,0,0.08);
+    transition:0.4s;
+    height:100%;
+}
+
+.choose-card:hover{
+    transform:translateY(-10px);
+}
+
+.choose-card i{
+    font-size:45px;
+    color:#f59e0b;
+}
+
+.choose-card h4{
+    margin:20px 0;
+    font-weight:700;
+}
+
+/* TEAM */
+
+.team-section{
+    padding:80px 0;
+}
+
+.team-card{
+    background:white;
+    border-radius:25px;
+    overflow:hidden;
+    text-align:center;
+    box-shadow:0 10px 30px rgba(0,0,0,0.08);
+    transition:0.4s;
+}
+
+.team-card:hover{
+    transform:translateY(-10px);
+}
+
+.team-card img{
+    width:100%;
+    height:350px;
+    object-fit:cover;
+}
+
+.team-card h4{
+    margin-top:20px;
+    font-weight:700;
+}
+
+.team-card p{
+    padding-bottom:25px;
+    color:#777;
+}
+
+/* REVIEW */
+
+.review-section{
+    padding:80px 0;
+}
+
+.review-box{
+    background:#0f172a;
+    color:white;
+    padding:70px;
+    border-radius:30px;
+}
+
+.review-box h2{
+    font-size:45px;
+    font-weight:700;
+}
+
+.review-box p{
+    margin:25px auto;
+    max-width:700px;
+    font-size:20px;
+}
+
+/* FOOTER */
+
+.footer{
+    background:#0f172a;
+    color:white;
+    padding:80px 0 30px;
+}
+
+.footer-logo{
+    font-size:32px;
+    font-weight:700;
+}
+
+.footer-text{
+    color:#cbd5e1;
+    margin-top:20px;
+    line-height:1.8;
+}
+
+.footer-title{
+    margin-bottom:25px;
+    font-weight:600;
+}
+
+.footer-links{
+    list-style:none;
+    padding:0;
+}
+
+.footer-links li{
+    margin-bottom:15px;
+}
+
+.footer-links a{
+    text-decoration:none;
+    color:#cbd5e1;
+    transition:0.3s;
+}
+
+.footer-links a:hover{
+    color:#ffc107;
+    padding-left:5px;
+}
+
+.social-icons i{
+    font-size:22px;
+    margin-right:15px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.social-icons i:hover{
+    color:#ffc107;
+}
+
+.subscribe-box{
+    display:flex;
+    overflow:hidden;
+    border-radius:50px;
+    background:white;
+}
+
+.subscribe-box input{
+    border:none;
+    outline:none;
+    padding:12px 20px;
+    width:100%;
+}
+
+.subscribe-box button{
+    border:none;
+    background:#ffc107;
+    padding:12px 25px;
+    font-weight:600;
+}
+
+.footer-line{
+    border-color:rgba(255,255,255,0.1);
+    margin:50px 0 30px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+    .hero-content h1{
+        font-size:42px;
+    }
+
+    .hero-content p{
+        font-size:18px;
+    }
+
+    .about-content h2{
+        font-size:34px;
+    }
+
+    .section-title h2{
+        font-size:32px;
+    }
+
+    .review-box{
+        padding:40px 20px;
+    }
+
+}
